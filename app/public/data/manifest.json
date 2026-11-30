@@ -1,40 +1,40 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-29T18:43:05.489712Z",
+  "generatedAt": "2026-11-30T23:25:52.945384Z",
   "mode": "live",
-  "datasetHash": "sha256:e335b0cb1ae1b692b3425abab62af28211d600f68bcd7a7a57c0601f7bed29d1",
+  "datasetHash": "sha256:7db66947b4ba72a9d360c7c639b2eb6293451f9c3b479e69329e5b7719850a7a",
   "observationCount": 411,
   "newsCount": 159,
   "companyCount": 4,
-  "lastAttemptAt": "2026-11-29T18:43:05.489712Z",
-  "lastSuccessfulRefresh": "2026-11-29T18:43:05.489712Z",
+  "lastAttemptAt": "2026-11-30T23:25:52.945384Z",
+  "lastSuccessfulRefresh": "2026-11-30T23:25:52.945384Z",
   "companyFreshness": [
     {
       "companyId": "MFC",
       "latestAvailablePeriodId": "2026-T3",
       "latestPublishedPeriodId": "2026-T2",
-      "latestSourceCheckAt": "2026-11-29T18:42:42.450887Z",
+      "latestSourceCheckAt": "2026-11-30T23:25:34.279642Z",
       "freshnessStatus": "stale"
     },
     {
       "companyId": "SLF",
       "latestAvailablePeriodId": "2026-AN",
       "latestPublishedPeriodId": "2026-T2",
-      "latestSourceCheckAt": "2026-11-29T18:42:49.572091Z",
+      "latestSourceCheckAt": "2026-11-30T23:25:38.290292Z",
       "freshnessStatus": "stale"
     },
     {
       "companyId": "GWO",
       "latestAvailablePeriodId": "2026-T3",
       "latestPublishedPeriodId": "2026-T3",
-      "latestSourceCheckAt": "2026-11-29T18:42:53.027842Z",
+      "latestSourceCheckAt": "2026-11-30T23:25:40.093613Z",
       "freshnessStatus": "current"
     },
     {
       "companyId": "IAG",
       "latestAvailablePeriodId": "2026-T3",
       "latestPublishedPeriodId": "2026-T3",
-      "latestSourceCheckAt": "2026-11-29T18:42:54.155619Z",
+      "latestSourceCheckAt": "2026-11-30T23:25:41.140851Z",
       "freshnessStatus": "current"
     }
   ]
